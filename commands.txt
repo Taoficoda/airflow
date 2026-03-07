@@ -1,0 +1,16 @@
+ # To add airflow as a dependency in the pyproject.toml file instead of using requirement.txt
+uv add airflow apache-airflow 
+
+# Create Virtual Enviroment
+uv synch 
+
+# Create .env file and store the airflow user id
+#This tells Docker Compose to run Airflow containers using the same UID as your host user.
+AIRFLOW_UID = 5000
+
+# login to the postgres API server where username & password is: airflow & airflow-postgres-1 is the container name
+docker exec -it airflow-postgres-1 psql -U airflow -d airflow       
+
+# use \dt to view information stored in the server
+
+# uv add providers
