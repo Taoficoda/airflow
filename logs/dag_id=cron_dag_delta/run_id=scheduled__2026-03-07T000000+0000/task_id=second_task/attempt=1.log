@@ -1,0 +1,8 @@
+{"timestamp":"2026-03-08T12:25:10.928361Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-08T12:25:10.936311Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_delta.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:25:11.061100Z","level":"info","event":"This is the second task of the first DAG","logger":"task.stdout"}
+{"timestamp":"2026-03-08T12:25:11.061087Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-08T12:27:20.962985Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-08T12:27:20.971650Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_delta.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:27:21.153362Z","level":"info","event":"This is the second task of the first DAG","logger":"task.stdout"}
+{"timestamp":"2026-03-08T12:27:21.153315Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}

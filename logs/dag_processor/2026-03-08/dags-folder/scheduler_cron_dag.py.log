@@ -1,0 +1,9 @@
+{"timestamp":"2026-03-08T12:12:00.776633Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:12:31.493812Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:13:02.254692Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:13:32.699852Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:14:03.207975Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:14:33.814579Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:15:04.216192Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:15:34.891965Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T12:16:05.349268Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scheduler_cron_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}

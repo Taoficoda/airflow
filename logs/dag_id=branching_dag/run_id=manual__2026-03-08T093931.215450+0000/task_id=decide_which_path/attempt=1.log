@@ -1,0 +1,8 @@
+{"timestamp":"2026-03-08T09:39:34.285193Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-08T09:39:34.289774Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/branches.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T09:39:34.385777Z","level":"info","event":"Deciding which path to take... This is the decider task of the first DAG","logger":"task.stdout"}
+{"timestamp":"2026-03-08T09:39:34.385762Z","level":"info","event":"Done. Returned value was: load_task","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-08T09:39:34.386045Z","level":"info","event":"Branch into load_task","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator","filename":"branch.py","lineno":44}
+{"timestamp":"2026-03-08T09:39:34.387322Z","level":"info","event":"Following branch {'load_task'}","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator","filename":"skipmixin.py","lineno":146}
+{"timestamp":"2026-03-08T09:39:34.387607Z","level":"info","event":"Skipping tasks [('no_load_task', -1)]","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator","filename":"skipmixin.py","lineno":185}
+{"timestamp":"2026-03-08T09:39:34.404649Z","level":"info","event":"Skipping downstream tasks.","logger":"task","filename":"task_runner.py","lineno":1083}

@@ -1,6 +1,6 @@
 # Import Airflow libraries/SDKs
 from airflow.sdk import dag, task
-import pandas as pd
+
 # Define the DA using the @dag decorator
 @dag(
         dag_id="xcom_dag_kwargs"
